@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+dist.bak-*/
+archive/
+/.gitignore.bak-*
+/*.md.bak-*
+/*.bak-*
+/tsconfig.tsbuildinfo
+/src/*.bak-*
