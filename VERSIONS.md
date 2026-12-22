@@ -1,5 +1,10 @@
 # VERSIONS: Abubakar Qureshi Personal Portfolio
 
+## v0.6.0 - 2026-12-22 - Added social preview metadata
+- What changed: Added Open Graph and Twitter Card metadata and a 1200 × 630 social preview image.
+- Why: Show a branded preview when the portfolio URL is shared.
+- How it was checked: Confirmed the image dimensions and verified the production build and generated metadata.
+
 ## v0.5.0 - 2026-12-20 - Added an AQ SVG favicon
 - What changed: Added a navy and mint AQ favicon at `public/favicon.svg` and referenced it from `index.html`.
 - Why: Give the portfolio a branded browser tab icon.
